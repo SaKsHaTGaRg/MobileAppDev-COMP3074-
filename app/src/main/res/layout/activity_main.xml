@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/name"
+        android:layout_width="397dp"
+        android:layout_height="20dp"
+        android:text="@string/sakshat_garg"
+        android:textAlignment="center"
+        android:textAllCaps="true"
+        android:textStyle="bold|italic" />
+
+    <TextView
+        android:id="@+id/idno"
+        android:layout_width="397dp"
+        android:layout_height="18dp"
+        android:text="@string/_101516778"
+        android:textAlignment="center"
+        android:textAppearance="@style/TextAppearance.AppCompat.Body1" />
+
+    <Button
+        android:id="@+id/btn_next"
+        android:layout_width="407dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="164dp"
+        android:text="@string/next" />
+
+</LinearLayout>
