@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">labEX2</string>
+    <string name="plus">+</string>
+    <string name="minus">-</string>
+    <string name="reset">Reset</string>
+    <string name="step">Step %1d</string> <!-- %1d is a placeholder-->
+    <string name="counter">Step %1d</string>
+    <string name="application_logo">application_logo</string>
+</resources>

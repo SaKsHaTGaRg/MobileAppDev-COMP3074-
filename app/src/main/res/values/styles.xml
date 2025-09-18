@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="RedButton" parent="Base.Theme.LabEX2">
+        <item name="backgroundTint">#870202</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+    <style name="OrangeButton" parent="Base.Theme.LabEX2">
+        <item name="backgroundTint">#F84705</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+</resources>
